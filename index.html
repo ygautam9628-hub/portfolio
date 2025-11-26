@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url('images/gkboss.jpg');
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background-color: lab(53.85% 13.56 -64.57);
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: bold;
+      color: hwb(0 96% 4%);
+      background-image: url('images/keith-misner-h0Vxgz5tyXA-unsplash.jpg');
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-5 bg-light">
+    <img src="images/IMG_20231204_124628.jpg" alt="Profile" class="profile-img mb-3">
+    <h1>Welcome to My Portfolio</h1>
+    <p class="text-muted">Data scientist | Data analyst | Bussiness analyst</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container py-5">
+    <h2 class="section-title">About Me</h2>
+    <p class="text-center">
+      I am an entry-level data analyst with a strong interest in turning data into meaningful insights. I enjoy working with data to identify trends, support decision-making, and solve real problems. Through academic projects, online courses, and hands-on practice, I’ve developed skills in data cleaning, visualization, and basic statistical analysis.
+
+      I work with tools such as Excel, SQL, Python, and Power BI/Tableau, and I am always looking to expand my knowledge. I’m motivated by curiosity and continuous learning, and I aim to bring a clear, analytical approach to every project I work on.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-light py-5">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="row text-center">
+        <div class="col-md-3"><h5>SQL</h5><div class="progress"><div class="progress-bar bg-success" style="width:80%"></div></div></div>
+        <div class="col-md-3"><h5>Python</h5><div class="progress"><div class="progress-bar bg-info" style="width:85%"></div></div></div>
+        <div class="col-md-3"><h5>Excel</h5><div class="progress"><div class="progress-bar bg-warning" style="width:70%"></div></div></div>
+        <div class="col-md-3"><h5>PowerBI</h5><div class="progress"><div class="progress-bar bg-danger" style="width:80%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container py-5">
+    <h2 class="section-title">My Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="project1.jpg" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Project Title 1</h5>
+            <p class="card-text">Short description of your project here.</p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="project2.jpg" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Project Title 2</h5>
+            <p class="card-text">Short description of your project here.</p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="bg-light py-5">
+    <div class="container">
+      <h2 class="section-title">Certificates</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card shadow-sm">
+            <img src="certificate1.jpg" class="card-img-top" alt="Certificate 1">
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card shadow-sm">
+            <img src="certificate2.jpg" class="card-img-top" alt="Certificate 2">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container py-5">
+    <h2 class="section-title">Contact Me</h2>
+    <form class="col-md-6 mx-auto">
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" placeholder="Your Name">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" placeholder="Your Email">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-dark w-100">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Gautam Kumar Yadav | Portfolio</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
